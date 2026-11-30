@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+6d2556f939cbeeb93cb02fd0ecc2c84649cd84b448bb65137c6482ce7e1e6fe4  sc_card_win_lin_v1.0.0.zip
+8add84873fdec4fd39dcc8df786593ca5daf19a9080c6cc922392d969cb1f716  install_card.ps1
